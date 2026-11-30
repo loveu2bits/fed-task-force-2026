@@ -1,5 +1,5 @@
 window.TASK_FORCE_DATA = {
-  updated: "2026-11-23",
+  updated: "2026-11-30",
   groups: [
     {
       id: "communications",

@@ -1,5 +1,5 @@
 window.FED_BOARD_DATA = {
-  updated: "2026-11-23",
+  updated: "2026-11-30",
   lanes: [
     {
       id: "leadership",
@@ -278,6 +278,15 @@ window.FED_BOARD_DATA = {
     }
   ],
   activities: [
+    {
+      date: "2026-11-25",
+      memberId: "michelle-bowman",
+      type: "演讲",
+      title: "《Modernizing Banking Supervision: A Shared Agenda for the Americas》：面向美洲的银行监管现代化共同议程",
+      summary: "Bowman 在巴西利亚 ASBA–BCBS–FSI 美洲银行监管高级别会议上以视频致辞，提出监管现代化三条路径：从 SVB 等失败中吸取教训、让信息转化为及时行动；监管框架围绕重大风险、问责与创新持续更新；加强美洲监管当局的实务合作。她披露 SVB 独立审查发现 2019 年至 2023 年 3 月共有 54 项需关注事项，却无一项要求其缩短证券久期或重组持有至到期账户，认为问题不是信息不足而是决策权分散、缺少问责，导致风险未被处置。她同时介绍美联储以风险为本的监管操作原则与监管职能重组，并警示 AI 等技术带来更多信息并不等于更好监管；作为 FSB 监管合作常设委员会主席，她呼吁对失败后分析中的假设先验证再纳入国际标准。本篇未就利率路径或通胀前景表态。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+    },
     {
       date: "2026-11-20",
       memberId: "lisa-cook",
@@ -649,6 +658,10 @@ window.FED_BOARD_DATA = {
     }
   ],
   sources: [
+    {
+      label: "Bowman 演讲：Modernizing Banking Supervision: A Shared Agenda for the Americas（2026-11-25）",
+      url: "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+    },
     {
       label: "Cook 演讲：The U.S. Economy in Global Context（2026-11-20）",
       url: "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm"
