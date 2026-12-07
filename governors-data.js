@@ -1,5 +1,5 @@
 window.FED_BOARD_DATA = {
-  updated: "2026-11-30",
+  updated: "2026-12-07",
   lanes: [
     {
       id: "leadership",
@@ -278,6 +278,24 @@ window.FED_BOARD_DATA = {
     }
   ],
   activities: [
+    {
+      date: "2026-12-04",
+      memberId: "michelle-bowman",
+      type: "新闻稿",
+      title: "FFIEC 敲定 CAMELS 评级体系修订：聚焦重大风险并提升透明度",
+      summary: "作为 FFIEC 主席，Bowman 牵头完成对 CAMELS 统一金融机构评级体系 30 年来的首次全面修订并对外发布最终方案。修订保留现有框架结构，但将综合与分项评级更紧密地锚定对机构财务状况和风险状况有实质影响的因素，强调信息转化为及时行动、明确问责与提升透明度；FFIEC 建议各成员机构采纳并实施新版评级体系。该发布聚焦银行监管框架调整，未涉及利率路径或通胀前景表态。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm"
+    },
+    {
+      date: "2026-12-01",
+      memberId: null,
+      type: "新闻稿",
+      title: "美联储最终规则：允许通过中介机构使用 FedNow 服务转移资金",
+      summary: "美联储理事会最终敲定规则，允许美国银行和信用社通过中介机构经由 FedNow 即时支付基础设施转移资金，规则与 2026 年 4 月的提案一致。新安排为 FedNow 参与机构支持更多私营部门用例，例如通过代理行完成跨境支付的国际环节；此前 FedNow 资金转移仅限两家美国银行之间进行。规则将在《联邦公报》公布后 30 天生效。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    },
     {
       date: "2026-11-25",
       memberId: "michelle-bowman",
@@ -658,6 +676,14 @@ window.FED_BOARD_DATA = {
     }
   ],
   sources: [
+    {
+      label: "FFIEC 新闻稿：CAMELS 评级体系最终修订（2026-12-04）",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm"
+    },
+    {
+      label: "美联储新闻稿：FedNow 中介机构转账最终规则（2026-12-01）",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    },
     {
       label: "Bowman 演讲：Modernizing Banking Supervision: A Shared Agenda for the Americas（2026-11-25）",
       url: "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
