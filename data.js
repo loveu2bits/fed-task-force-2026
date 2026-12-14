@@ -1,5 +1,5 @@
 window.TASK_FORCE_DATA = {
-  updated: "2026-12-07",
+  updated: "2026-12-14",
   groups: [
     {
       id: "communications",
@@ -548,6 +548,24 @@ window.TASK_FORCE_DATA = {
   ],
   activities: [
     {
+      date: "2026-12-09",
+      memberId: "raghuram-rajan",
+      type: "出席",
+      title: "《Inflation, Debt, and AI: A Global Economy at a Crossroads》：芝加哥大学布斯商学院 2027 经济展望论坛",
+      summary: "Rajan 与 Kroszner、Yueran Ma 一同出席芝加哥大学布斯商学院 Economic Outlook 论坛（12 月 9 日芝加哥、12 月 10 日纽约），围绕通胀能否缓和、利率走向、11 月大选后的经济政策、债务与赤字对增长和市场的冲击，以及 AI 如何重塑投资、生产率与劳动力，讨论 2027 年全球经济前景。芝加哥场由《Chicago Booth Review》主编 Hal Weitzman 主持，纽约场由 AQR 创始人 Cliff Asness 主持。",
+      source: "Chicago Booth",
+      url: "https://connect.chicagobooth.edu/events/304866"
+    },
+    {
+      date: "2026-12-07",
+      memberId: "thomas-sargent",
+      type: "演讲",
+      title: "《AI is a Powerful Assistant, Not a Substitute for Economists》：北大汇丰第五届诺奖对话谈 AI 与经济学的边界",
+      summary: "Sargent 在北大汇丰商学院第五届诺奖对话中与金融学终身副教授 Jake Zhao 对谈，指出 AI 能高效完成经济学的数学推演，却无法替代经济学本身：经济学需要解释一个并非自洽封闭的世界，而“科学不是数学”。他把 AI 视为“强大的助手、很好的合著者或研究生”，可完成界定明确的任务，但研究者须比带人类学生更严格地把关，因为 AI 无法像人一样自行补足空白。他提到纽大本科课上约 75%–80% 学生用 AI 做作业、削弱了学习过程，因而改为无手机与电脑的当堂期末考；在就业上，他认为 AI 导致失业的证据“出奇地弱”，并坚持只让 AI 使用自己已理解的方法。",
+      source: "PR Newswire / 北京大学汇丰商学院",
+      url: "https://en.prnasia.com/releases/apac/ai-is-a-powerful-assistant-not-a-substitute-for-economists-nobel-laureate-thomas-j-sargent-on-ai-and-economics-559440.shtml"
+    },
+    {
       date: "2026-11-18",
       memberId: "raghuram-rajan",
       type: "报告/文章",
@@ -810,6 +828,14 @@ window.TASK_FORCE_DATA = {
     }
   ],
   sources: [
+    {
+      label: "Chicago Booth 经济展望论坛：Inflation, Debt, and AI（Rajan 出席，2026-12-09/10）",
+      url: "https://connect.chicagobooth.edu/events/304866"
+    },
+    {
+      label: "PR Newswire / 北大汇丰：诺奖得主 Sargent 谈 AI 与经济学（2026-12-07）",
+      url: "https://en.prnasia.com/releases/apac/ai-is-a-powerful-assistant-not-a-substitute-for-economists-nobel-laureate-thomas-j-sargent-on-ai-and-economics-559440.shtml"
+    },
     {
       label: "Rajan 专栏：The Silver Lining of a Data-Center Slowdown（2026-11-18）",
       url: "https://countercurrents.org/2026/11/the-silver-lining-of-a-data-center-slowdown/"

@@ -1,5 +1,5 @@
 window.FED_BOARD_DATA = {
-  updated: "2026-12-07",
+  updated: "2026-12-14",
   lanes: [
     {
       id: "leadership",
@@ -278,6 +278,42 @@ window.FED_BOARD_DATA = {
     }
   ],
   activities: [
+    {
+      date: "2026-12-11",
+      memberId: "lisa-cook",
+      type: "演讲",
+      title: "《Continuous Improvement in Financial Stability Analysis》（纽约商业经济协会）",
+      summary: "作为理事会金融稳定委员会主席，Cook 阐述美联储金融稳定分析的持续改进：在传统四大脆弱性（资产估值、企业与家庭借贷、金融部门杠杆、融资风险）框架外，新增前瞻性情景分析，探索资产价格急跌、企业信用恶化等尾部冲击如何通过去杠杆、基金赎回与交易商资产负债表约束放大。她评估当前金融体系在波动加剧中仍具韧性，家庭与企业资产负债表稳健、银行资本充足；指出 AI 是市场联系人调查中最受关注的风险（估值、网络安全、复杂融资），并宣布理事会将于 2027 年 5 月 21 日举办首届年度金融稳定会议。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+    },
+    {
+      date: "2026-12-10",
+      memberId: null,
+      type: "新闻稿",
+      title: "FDIC、美联储与 OCC 敲定监管资本框架现代化最终规则",
+      summary: "三家联邦银行监管机构联合发布最终规则，精简各规模银行的资本要求并使其与风险更匹配，落实巴塞尔 III 最后组成部分：大型国际活跃银行由两套计算改为一套，改进信用、市场与操作风险校准，并调整住房抵押贷款资本要求以减少放贷抑制；资产超 1000 亿美元的银行须将特定证券未实现损益计入监管资本（设过渡期）。美联储另发布第二项最终规则，改进全球系统重要性银行附加资本的系统性风险计量。规则将于 2028 年 1 月 1 日生效，部分条款设过渡期。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+      date: "2026-12-09",
+      memberId: null,
+      type: "议息",
+      title: "FOMC 以 12-0 全票加息 25 个基点至 4.00%-4.25%",
+      summary: "FOMC 在 12 月 8-9 日会议后以 12-0 全票决定将联邦基金利率目标区间上调 25 个基点至 4.00%-4.25%，延续 9 月以来的紧缩路径，并继续维持充足准备金体制。声明称经济活动正以强劲步伐扩张，地缘政治发展令不确定性仍高但国内支出有韧性，生产率增长强劲、资本投资旺盛，就业增长与劳动力队伍保持同步、失业率变动不大；通胀仍处高位，本次行动将支持通胀及时回到 2% 目标——「委员会将实现价格稳定」。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      date: "2026-12-09",
+      memberId: null,
+      type: "新闻稿",
+      title: "FOMC 发布 12 月经济预测摘要（SEP）：2027 年利率中位升至 4.6%",
+      summary: "随 12 月会议发布的 SEP 显示，2026 年联邦基金利率中位维持在 4.1%，但 2027 年中位由 9 月的 4.1% 大幅上移至 4.6%，2028、2029 年分别为 4.1%、3.6%，长期 3.4%，暗示紧缩路径更陡、降息时点更晚。2026 年 GDP 增速中位由 2.3% 上修至 2.9%，2027 年 2.5%；PCE 通胀 2026 年维持 3.7%、2027 年升至 2.4%，核心 PCE 2027 年升至 2.7%；失业率 2027 年起升至 4.2%。",
+      source: "Federal Reserve",
+      url: "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
     {
       date: "2026-12-04",
       memberId: "michelle-bowman",
@@ -676,6 +712,22 @@ window.FED_BOARD_DATA = {
     }
   ],
   sources: [
+    {
+      label: "Cook 演讲：Continuous Improvement in Financial Stability Analysis（2026-12-11）",
+      url: "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+    },
+    {
+      label: "美联储等三机构新闻稿：监管资本框架现代化最终规则（2026-12-10）",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+      label: "美联储新闻稿：FOMC 加息 25bp 至 4.00%-4.25%（2026-12-09）",
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      label: "美联储：FOMC 经济预测摘要（2026-12-09）",
+      url: "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
     {
       label: "FFIEC 新闻稿：CAMELS 评级体系最终修订（2026-12-04）",
       url: "https://www.federalreserve.gov/newsevents/pressreleases/other20261204a.htm"
